@@ -1,0 +1,165 @@
+/* 🔹 Top Bar */
+.top-bar {
+  background: black;
+  color: #ff4d4d;
+  display: flex;
+  justify-content: space-around;
+  font-size: 12px;
+  padding: 6px 0;
+}
+
+/* 🔹 Main Header */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+}
+
+/* 🔹 Left Section */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logo */
+.logo-img {
+  width: 150px;
+  height: 50px;
+  object-fit: contain;
+}
+
+/* 🔹 Center Logo */
+.center h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* 🔹 Right Section */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  gap: 18px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* 🔹 Language Dropdown */
+.lang-dropdown {
+  position: relative;
+}
+
+.lang-dropdown select {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  padding-right: 15px;
+}
+
+/* Dropdown arrow */
+.lang-dropdown::after {
+  content: "⌄";
+  position: absolute;
+  right: 0;
+  top: 2px;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+/* 🔹 Navigation */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: #555;
+}
+
+/* 🔹 Hamburger Menu */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+/* 🔹 MOBILE STYLES */
+@media (max-width: 768px) {
+
+  /* Show hamburger */
+  .menu-icon {
+    display: block;
+  }
+
+  /* Header padding */
+  .main-header {
+    padding: 15px;
+  }
+
+  /* Logo small */
+  .logo-img {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Center text */
+  .center h1 {
+    font-size: 20px;
+  }
+
+  /* Icons spacing */
+  .icons {
+    gap: 12px;
+  }
+
+  /* Hide language dropdown */
+  .lang-dropdown {
+    display: none;
+  }
+
+  /* Top bar */
+  .top-bar {
+    font-size: 10px;
+  }
+
+  /* 🔥 Mobile Navbar (Hidden by default) */
+  .nav {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    background: white;
+  }
+
+  /* 🔥 Show when active */
+  .nav.active {
+    display: flex;
+  }
+}

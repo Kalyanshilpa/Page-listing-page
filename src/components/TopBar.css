@@ -1,0 +1,124 @@
+/* 🔹 Main Container */
+.topbar {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* 🔹 Desktop Layout */
+.topbar-desktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+/* Left */
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.items {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.filter-btn {
+  border: none;
+  background: none;
+  color: #888;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Right */
+.topbar-right {
+  position: relative;
+}
+
+/* 🔹 Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-header {
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Dropdown box */
+.dropdown-menu {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  width: 200px;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+/* Items */
+.dropdown-item {
+  padding: 10px 15px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f5f5f5;
+}
+
+/* 🔹 MOBILE VIEW */
+.topbar-mobile {
+  display: none;
+}
+
+/* 🔥 Responsive */
+@media (max-width: 768px) {
+
+  /* Hide desktop */
+  .topbar-desktop {
+    display: none;
+  }
+
+  /* Show mobile */
+  .topbar-mobile {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    position: relative;
+  }
+
+  /* Filter & Sort */
+  .mobile-filter,
+  .mobile-sort {
+    flex: 1;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  /* Divider */
+  .divider {
+    width: 1px;
+    height: 20px;
+    background: #ddd;
+  }
+
+  /* Mobile dropdown */
+  .mobile-dropdown {
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    width: 180px;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+  }
+}

@@ -1,0 +1,17 @@
+.main-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 20px 40px;
+}
+
+/* Sidebar fixed width */
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+/* Product grid takes remaining space */
+.product-grid {
+  flex: 1;
+}
